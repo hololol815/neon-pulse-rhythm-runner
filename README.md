@@ -25,6 +25,10 @@
 
 설치나 빌드 과정은 없습니다. 브라우저의 오디오 재생 정책에 따라 첫 사용자 입력 후 음악이 시작됩니다.
 
+## 발표 자료
+
+프로젝트를 소개하는 What / Why / When 구성의 애니메이션 웹 슬라이드는 [GitHub Pages에서 보기](https://hololol815.github.io/neon-pulse-rhythm-runner/)를 이용하세요. 키보드 방향키, 스페이스바, 화면 버튼 또는 모바일 스와이프로 넘길 수 있습니다.
+
 ## 조작
 
 | 입력 | 동작 |
@@ -48,4 +52,7 @@
 ```text
 index.html   게임 전체 (스타일과 스크립트 포함)
 README.md    프로젝트 소개 및 실행 안내
+docs/
+  index.html 발표용 What / Why / When 웹 슬라이드
+  assets/    실제 게임 화면 캡처
 ```
